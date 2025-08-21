@@ -1,0 +1,63 @@
+
+$primary: #5BACC3;
+$bg-color: #FFF0ED; 
+$font-color: #393939; 
+$secondary: #FFF; 
+$alternate: #909090;
+$second-bg-color: #F7F7F7; 
+
+$myFontSize: 3.75rem; 
+$MenuFont: 1.3rem; 
+
+
+.navbarlist {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-around;
+
+&__item {
+    display: inline;
+    margin: 10px;
+    padding-right: 20px;
+    padding-left: 20px;
+}
+
+&__item a:hover {
+    color: $primary;
+}
+
+ &__link {
+    color: $font-color;
+ }
+
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline; 
+    background-color: $bg-color;
+&__title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} 
+}
+
+.navbar {
+    .navbar {
+        background-color: $bg-color;
+        .main_header {display: inline;}
+        padding-block: 20px;
+    }
+}
+
+.main__header { 
+    font-size: $myFontSize; 
+    font-weight: 300; 
+    font-weight:lighter; 
+    text-align: left;
+}
+       

@@ -1,0 +1,290 @@
+.navbarlist {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  justify-content: space-around;
+}
+.navbarlist__item {
+  display: inline;
+  margin: 10px;
+  padding-right: 20px;
+  padding-left: 20px;
+}
+.navbarlist__item a:hover {
+  color: #5BACC3;
+}
+.navbarlist__link {
+  color: #393939;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  background-color: #FFF0ED;
+}
+.navbar__title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.navbar .navbar {
+  background-color: #FFF0ED;
+  padding-block: 20px;
+}
+.navbar .navbar .main_header {
+  display: inline;
+}
+
+.main__header {
+  font-size: 3.75rem;
+  font-weight: 300;
+  font-weight: lighter;
+  text-align: left;
+}
+
+.NitroCoffee_header {
+  position: relative;
+  font-size: 3.75rem;
+  font-weight: 300;
+  font-weight: lighter;
+  margin: 0%;
+}
+
+.Nitro {
+  background-color: #FFF0ED;
+  display: flex;
+  justify-content: space-evenly;
+}
+.Nitro__planner {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: left;
+}
+
+.NitroCoffee {
+  margin-right: 50%;
+}
+
+.Nitrobutton {
+  font-size: 1.313rem;
+  font-weight: 400;
+  background-color: #5BACC3;
+  color: #FFF;
+  width: 180px;
+  padding: 20px;
+  margin: 20px;
+}
+
+h2 {
+  font-size: 3.75rem;
+  font-weight: 300;
+  font-weight: lighter;
+  margin-top: 0%;
+}
+
+h3 {
+  font-size: 2.063rem;
+  font-weight: 300;
+  font-weight: light;
+}
+
+a {
+  font-size: 1.313rem;
+  font-weight: 400;
+  font-weight: normal;
+}
+
+.button {
+  font-size: 1.313rem;
+  font-weight: 400;
+  font-weight: normal;
+}
+
+.button {
+  background-color: #5BACC3;
+  color: white;
+}
+
+p {
+  font-size: 1.125rem;
+  font-weight: 400;
+  font-weight: normal;
+}
+
+.discount {
+  font-size: 2.813rem;
+  font-weight: bold;
+  font-weight: 700;
+}
+
+.discount {
+  width: 90%;
+  padding: 20px;
+  margin: 20px;
+  background-color: #393939;
+  color: white;
+  text-align: center;
+  position: relative;
+  top: 120px;
+}
+
+.Articlediscount {
+  max-height: 400px;
+  margin: 300px;
+  align-items: center;
+}
+
+nav {
+  background-color: #FFF0ED;
+}
+
+#bag {
+  height: 35rem;
+  width: 20rem;
+  position: relative;
+}
+
+.Products {
+  height: 280px;
+  padding: 20px;
+  margin: 20px;
+}
+
+.flex-container {
+  display: flex;
+  height: 27rem;
+  align-items: center;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  border-radius: 0.6rem;
+  margin-bottom: 100px;
+}
+
+.image-container {
+  width: 330px;
+  height: 440px;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 9px -1px;
+}
+
+.coffeebeans {
+  background-color: #FFF0ED;
+  margin: 0%;
+}
+
+.coldbrew {
+  background-color: #FFF0ED;
+  margin: 0%;
+}
+
+.inhousebrew {
+  background-color: #FFF0ED;
+  margin: 0%;
+}
+
+span {
+  color: #5BACC3;
+  text-align: center;
+}
+
+.button {
+  width: 180px;
+  padding: 20px;
+  margin: 20px;
+}
+
+.Productsection {
+  text-align: center;
+  background-color: #F7F7F7;
+}
+
+.details__footer {
+  background-color: #FFF0ED;
+  padding: 1.25rem;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.details__footer {
+  display: flex;
+  margin: 1.25rem;
+}
+
+.details__footer {
+  flex-basis: 200px;
+  flex-grow: 1;
+  text-align: center;
+}
+
+.details__Column {
+  margin: 20px;
+  padding: 20px;
+}
+
+.discountlogos {
+  width: 50px;
+}
+
+.discountimages {
+  display: flex;
+  justify-content: space-around;
+  max-width: 400px;
+  align-items: center;
+}
+
+.learnmore {
+  position: relative;
+  top: 80px;
+  left: 10px;
+  font-size: 1.313rem;
+  font-weight: 400;
+  background-color: #5BACC3;
+  color: white;
+  width: 200px;
+  padding: 20px;
+}
+
+.learnbutton {
+  margin-bottom: 0%;
+}
+
+.tiltedcan {
+  position: absolute;
+  left: 1400px;
+  top: 1900px;
+}
+
+#canbackground {
+  position: absolute;
+  left: 1250px;
+  top: 1800px;
+  width: 400px;
+  margin: 20px;
+  padding: 20px;
+  border-width: 5px;
+  border-color: #5BACC3;
+  offset: 20px;
+}
+
+.discount_sign {
+  background-color: #393939;
+  width: 90%;
+  margin-left: 5%;
+  margin-right: 5%;
+  text-align: center;
+  height: 80px;
+}
+
+.discount__banner {
+  color: #F7F7F7;
+  font-size: 2rem;
+  padding-top: 20px;
+}
